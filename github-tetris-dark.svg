@@ -543,12 +543,12 @@
 <rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
 <rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
 </g>
-<g transform="translate(637.5 17.5)">
+<g transform="translate(637.5 25.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -37.5;0 -37.5;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.52592;0.53771;0.96809;0.9855;1.0" />
 <rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
 <rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
 <rect x="0.0" y="15.0" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
-<rect x="0.0" y="22.5" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
+<rect x="12.5" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
 </g>
 <g transform="translate(275.0 17.5)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -30.0;0 -30.0;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.54133;0.55076;0.96809;0.9855;1.0" />
@@ -570,9 +570,9 @@
 </g>
 <g transform="translate(487.5 17.5)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -30.0;0 -30.0;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.58049;0.58992;0.96809;0.9855;1.0" />
-<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
-<rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
-<rect x="0.0" y="15.0" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
+<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
+<rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
+<rect x="0.0" y="15.0" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
 </g>
 <g transform="translate(562.5 25.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -30.0;0 -30.0;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.59355;0.60297;0.96809;0.9855;1.0" />
@@ -587,9 +587,9 @@
 </g>
 <g transform="translate(162.5 25.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -37.5;0 -37.5;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.62672;0.63851;0.96809;0.9855;1.0" />
-<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
-<rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
-<rect x="0.0" y="15.0" width="10" height="5" rx="1" ry="1" fill="#6f3f40" />
+<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
+<rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
+<rect x="0.0" y="15.0" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
 </g>
 <g transform="translate(275.0 10.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -22.5;0 -22.5;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.64213;0.6492;0.96809;0.9855;1.0" />
@@ -678,9 +678,10 @@
 </g>
 <g transform="translate(637.5 10.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -15.0;0 -15.0;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.80711;0.81182;0.96809;0.9855;1.0" />
-<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
-<rect x="12.5" y="0.0" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
-<rect x="12.5" y="7.5" width="10" height="5" rx="1" ry="1" fill="#3c5a76" />
+<rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
+<rect x="0.0" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
+<rect x="12.5" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
+<rect x="12.5" y="7.5" width="10" height="5" rx="1" ry="1" fill="#6a5e3a" />
 </g>
 <g transform="translate(62.5 55.0)">
 <animateTransform attributeName="transform" type="translate" additive="sum" dur="27.580s" repeatCount="indefinite" calcMode="linear" values="0 -52.5;0 -52.5;0 0.0;0 0.0;0 60.0;0 60.0" keyTimes="0.0;0.81545;0.83194;0.96809;0.9855;1.0" />
@@ -696,5 +697,5 @@
 <rect x="0.0" y="0.0" width="10" height="5" rx="1" ry="1" fill="#6f5036" />
 </g>
 </g>
-<metadata>{"username": "Treenixie", "active_cells": 164, "mode": "gravity-stack"}</metadata>
+<metadata>{"username": "Treenixie", "active_cells": 165, "mode": "gravity-stack"}</metadata>
 </svg>
