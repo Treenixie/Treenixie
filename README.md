@@ -28,5 +28,5 @@
 </p>
 
 <!-- PROFILE_YEAR_START -->
-<p align="center"><sub>2026</sub></p>
+<p align="center"><sub>2027</sub></p>
 <!-- PROFILE_YEAR_END -->
